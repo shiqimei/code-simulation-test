@@ -1,0 +1,12 @@
+{
+  "name": "tetris-cli",
+  "version": "1.0.0",
+  "description": "A CLI Tetris game with WASD/Arrow key controls",
+  "main": "tetris.js",
+  "scripts": {
+    "start": "node tetris.js"
+  },
+  "keywords": ["tetris", "cli", "game", "terminal"],
+  "author": "",
+  "license": "MIT"
+}
